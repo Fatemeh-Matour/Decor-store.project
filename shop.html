@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>محصولات || نقش و نور</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="brand">نقش و نور</a>
+        <nav class="main-nav" id="mainNav">
+          <ul>
+            <li><a href="index.html"></a>خانه</li>
+            <li><a href="shop.html"></a>محصولات</li>
+            <li><a href="#"></a>دسته بندی ها</li>
+            <li><a href="about.html"></a>درباره ما</li>
+            <li><a href="contact.html"></a>تماس با ما</li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn search-btn" aria-label="جستجو">🔍</button>
+          <button class="icon-btn cart-btn" aria-label="سبد خرید">🛒</button>
+          <button id="hamburger" aria-label="منوی موبایل">⭕︎⭕︎⭕︎</button>
+        </div>
+      </div>
+    </header>
+    <!--Title-->
+    <section class="page-head container">
+      <h1>محصولات</h1>
+      <p class="muted">انتخاب کنید و خانه تان را با آثار هنری گرم تر کنید.</p>
+    </section>
+
+    <!--Filter-->
+    <section class="filters container">
+      <button class="filter-btn active" data-filter="all">همه</button>
+      <button class="filter-btn" data-filter="wood">چوبی</button>
+      <button class="filter-btn" data-filter="clay">سفالی</button>
+      <button class="filter-btn" data-filter="glass">شیشه ای</button>
+      <button class="filter-btn" data-filter="fabric">پارچه ای</button>
+    </section>
+
+    <!--products-grid-->
+    <section class="products-grid container">
+      <!--کارت محصول نمونه-->
+      <article class="product-card" data-cat="wood">
+        <img src="./image/تابلو چوبی طبیعی.webp" alt="تابلو چوبی" />
+        <div class="card-body">
+          <h3>تابلو چوبی طبیعی</h3>
+          <p class="muted small">چوبی _ دست ساز</p>
+          <div class="price">490,000 تومان</div>
+        </div>
+      </article>
+      <article class="product-card" data-cat="clay">
+        <img src="./image/مجسمه سفالی ظریف.jpg" alt="مجسمه سفالی" />
+        <div class="card-body">
+          <h3>مجسمه سفالی ظریف</h3>
+          <p class="muted small">سفالی _ هنری</p>
+          <div class="price">220,000 تومان</div>
+        </div>
+      </article>
+      <article class="product-card" data-cat="glass">
+        <img src="./image/گلدان شیشه ای دکراتیو.png" alt="گلدان شیشه ای" />
+        <div class="card-body">
+          <h3>گلدان شیشه ای دکوراتیو</h3>
+          <p class="muted small">شیشه ای _ دست ساز</p>
+          <div class="price">300,000 تومان</div>
+        </div>
+      </article>
+      <article class="product-card" data-cat="fabric">
+        <img src="./image/کوسن پارچه ای.jpg" alt="کوسن پارچه ای" />
+        <div class="card-body">
+          <h3>کوسن پارچه ای طرح دار</h3>
+          <p class="muted small">پارچه ای _ مینیمال</p>
+          <div class="price">160,000 تومان</div>
+        </div>
+      </article>
+      <article class="product-card" data-cat="wood">
+        <img src="./image/مجسمه چوبی.webp" alt="مجسمه چوبی" />
+        <div class="card-body">
+          <h3>مجسمه چوبی انتزاعی</h3>
+          <p class="muted small">چوبی _ مدرن</p>
+          <div class="price">280,000 تومان</div>
+        </div>
+      </article>
+      <article class="product-card" data-cat="clay">
+        <img src="./image/ظرفی سفالی ساده.jpg" alt="ظرف سفالی ساده" />
+        <div class="card-body">
+          <h3>ظرف سفالی ساده</h3>
+          <p class="muted small">سفالی _ کلاسیک</p>
+          <div class="price">190,000 تومان</div>
+        </div>
+      </article>
+
+      <article class="product-card" data-cat="glass">
+        <img src="./image/لیوان شیشه ای.jpg" alt="لیوان شیشه ای" />
+        <div class="card-body">
+          <h3>لیوان شیشه ای ساده</h3>
+          <p class="muted small">شیشه ای _ مدرن</p>
+          <div class="price">80,000 تومان</div>
+        </div>
+      </article>
+      <article class="product-card" data-cat="fabric">
+        <img src="./image/رومیزی.webp" alt="رومیزی پارچه ای" />
+        <div class="card-body">
+          <h3>رومیزی پارچه ای سنتی</h3>
+          <p class="muted small">پارچه ای _ کلاسیک</p>
+          <div class="price">170,000 تومان</div>
+        </div>
+      </article>
+    </section>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="brand-block">
+          <a href="./index.html" class="brand">نقش و نور</a>
+          <p class="muted small">هنر و دکور برای زندگی زیبا</p>
+        </div>
+        <div class="contact-block">
+          <p class="small muted">ایمیل: ....</p>
+        </div>
+      </div>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
